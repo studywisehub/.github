@@ -1,0 +1,1 @@
+# StudyWise Hub — StudyWise Hub is a plain-English guide to what online degrees and career certifications really cost in the US and the UK, with prices from named sources and a free certification cost calculator. Website: https://studywisehub.co.uk — Contact: info@studywisehub.co.uk
